@@ -1,85 +1,52 @@
-# SNR Agriculture - Chin State, Myanmar
+# Hackatom — Agriculture and energy concept website
 
-A React + Vite project showcasing Small Nuclear Reactor technology for agricultural development in Chin State, Myanmar.
+A team presentation website for an agriculture and energy concept, with maps, visual pages, charts and 3D assets.
 
-## Features
+**Status:** Prototype or proof of concept. Source reviewed on 29 November 2026 at `efcecd8eed87`. This status does not imply production readiness.
 
-- **Responsive Design**: Fully responsive using Tailwind CSS v4
-- **Modern React**: Built with React 19 and React Router v7
-- **Fast Development**: Powered by Vite 7
-- **Clean Code**: ESLint configured for best practices
+[Architecture](docs/architecture.md) · [Development log](docs/development-log.md) · [Design decisions](docs/design-decisions.md) · [Security](docs/security.md) · [Earlier project reference](docs/project-reference.md)
 
-## Tech Stack
+## What is implemented
 
-- React 19
-- React Router DOM 7
-- Tailwind CSS 4
-- Vite 7
+| Location | Responsibility |
+|---|---|
+| [src/App.jsx](src/App.jsx) | Routes for concept pages |
+| [src/pages](src/pages) | Presentation content |
+| [src/pages/Contact.jsx](src/pages/Contact.jsx) | Local-only contact form |
+| [src/three/MyModel.jsx](src/three/MyModel.jsx) | 3D model component |
+| [public/images](public/images) | Presentation assets |
+| [package.json](package.json) | Build scripts and dependencies |
 
-## Getting Started
+**Stack:** React, Vite, JavaScript, React Router, Leaflet, Chart.js, Three.js.
 
-### Prerequisites
+## Setup and run
 
-- Node.js 18+ 
-- npm or yarn
+Commands below start in the repository root unless an explicit directory change is shown.
 
-### Installation
+Use the tracked npm lockfile. This is a browser frontend; no backend or database service is demonstrated by the inspected default-branch tree.
 
-```bash
-# Clone the repository
-git clone <your-repo-url>
-cd snr-project
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
+```powershell
+npm.cmd ci
+npm.cmd run build
+npm.cmd run dev
 ```
 
-### Available Scripts
+## Verification
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
+Build and lint scripts exist; no automated test script is defined. Check routing, map loading, responsive pages and asset behavior manually.
 
-## Project Structure
+Runtime tests were not rerun for this repository during the documentation audit. Commands and source paths were checked against the snapshot; environment-dependent behavior remains unverified.
 
-```
-src/
-├── components/
-│   ├── Navbar.jsx
-│   ├── ImageSlider.jsx
-│   └── LocationMap.jsx
-├── pages/
-│   ├── Home.jsx
-│   ├── About.jsx
-│   ├── Contact.jsx
-│   └── locations/
-│       ├── DataCenter.jsx
-│       ├── Farms.jsx
-│       └── Operators.jsx
-├── App.jsx
-├── main.jsx
-└── index.css
-```
+## Known limitations
 
-## Key Fixes from Original Code
+- The contact form logs input and shows a success alert without sending a request.
+- Rendered power/agriculture concepts are not proof of deployed infrastructure.
+- Individual contribution and the relationship between master and dev need explicit attribution.
 
-1. **Removed duplicate BrowserRouter** - Router was wrapped twice (in App.jsx and main.jsx)
-2. **Fixed image sizing** - Slider images now properly fill the container
-3. **Added responsive design** - All components are now mobile-friendly
-4. **Added missing location pages** - DataCenter, Farms, and Operators pages
-5. **Fixed emoji encoding** - Contact page now displays icons properly
-6. **Converted CSS to Tailwind** - All custom CSS replaced with Tailwind utilities
+## Proposed next step
 
-## Responsive Breakpoints
-
-- Mobile: < 640px
-- Tablet: 640px - 1024px  
-- Desktop: > 1024px
+Add a precise contribution statement and a short walkthrough; no backend is necessary just to improve this case study.
 
 ## License
 
-MIT
+No project license file is present at the repository root in this snapshot. No new license has been selected; retain all existing third-party notices.
